@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,35:3b0f6e,70:7c3aed,100:06b6d4&height=240&section=header&text=MEXO&fontSize=90&fontColor=ffffff&fontAlignY=38&desc=Building%20real%20products%20from%20a%20phone%20%E2%80%94%20no%20PC%2C%20no%20excuses&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Mexo header"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=Android+apps+%E2%80%A2+AI+assistants+%E2%80%A2+Telegram+bots;B.Tech+CSE+(AI+%26+ML)+student+from+Lucknow%2C+India;Everything+here+was+built+and+shipped+from+my+phone;Open+source+%E2%80%A2+Games+%E2%80%A2+3D+%E2%80%A2+Automation" alt="Typing intro"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=Android+apps+%E2%80%A2+Open+source+tools+%E2%80%A2+HTML5+games;B.Tech+CSE+(AI+%26+ML)+student+from+Lucknow%2C+India;Everything+here+was+built+and+shipped+from+my+phone;Open+source+%E2%80%A2+Games+%E2%80%A2+3D+%E2%80%A2+Automation" alt="Typing intro"/></a>
 
 <p>
   <a href="https://thelbs.gt.tc"><img src="https://img.shields.io/badge/Portfolio-thelbs.gt.tc-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
@@ -19,7 +19,7 @@
 name: Mexo
 based_in: Lucknow, India 🇮🇳
 studying: B.Tech CSE (AI & ML) — Bansal Institute of Engineering and Technology
-building: Android apps, AI assistants, Telegram bots, browsers, games
+building: Android apps, open-source tools, HTML5 games
 superpower: Shipping real products entirely from an Android phone
 currently: PhoneDev • HTML5 games
 ask_me_about: Android, Python bots, Telegram automation, AI APIs, Blender 3D
