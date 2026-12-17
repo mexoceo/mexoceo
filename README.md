@@ -21,14 +21,13 @@ based_in: Lucknow, India 🇮🇳
 studying: B.Tech CSE (AI & ML) — Bansal Institute of Engineering and Technology
 building: Android apps, AI assistants, Telegram bots, browsers, games
 superpower: Shipping real products entirely from an Android phone
-currently: PhoneDev • JARVIS/Zeno voice assistant • Mexo Browser • HTML5 games
+currently: PhoneDev • HTML5 games
 ask_me_about: Android, Python bots, Telegram automation, AI APIs, Blender 3D
 motto: "No PC? No problem. Build it anyway."
 ```
 
 - 📱 I build and release **complete products from my phone** — code, builds, testing, publishing
 - 🤖 Creator of **PhoneDev** — build Android apps with AI, from your phone, no PC and no credit card
-- 🎙️ Building **JARVIS & Zeno** — a Hindi/Hinglish voice assistant that listens, remembers and acts
 - 🎮 My HTML5 game **Magnebot Scrap Rush** is submitted to **CrazyGames** for Basic Launch review
 - 🌐 Portfolio: **[thelbs.gt.tc](https://thelbs.gt.tc)** · Tech reels: **[@mexo.tech](https://www.instagram.com/mexo.tech)**
 
@@ -37,20 +36,12 @@ motto: "No PC? No problem. Build it anyway."
 <div align="center">
 
 <a href="https://github.com/mexoceo/PhoneDev"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mexoceo&repo=PhoneDev&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="PhoneDev"/></a>
-<a href="https://github.com/mexoceo/Browser"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mexoceo&repo=Browser&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Mexo Browser"/></a>
-
-<a href="https://github.com/mexoceo/AssistantJarvis-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mexoceo&repo=AssistantJarvis-&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Assistant Jarvis"/></a>
-<a href="https://github.com/mexoceo/Newass"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mexoceo&repo=Newass&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Newass"/></a>
 
 </div>
 
 | Project | What it is | Stack |
 |---|---|---|
 | 📱 **[PhoneDev](https://github.com/mexoceo/PhoneDev)** | Build Android apps with AI from your phone — templates, checker, prompts, proof apps | Python · Kotlin · GitHub Actions |
-| 🌐 **[Mexo Browser](https://github.com/mexoceo/Browser)** | My own browser for Android, Windows & macOS | Kotlin · Electron |
-| 🎙️ **[AssistantJarvis-](https://github.com/mexoceo/AssistantJarvis-)** | JARVIS + Zeno voice assistant for Android | Java · Gemini API |
-| 🖥️ **[Newass](https://github.com/mexoceo/Newass)** | JARVIS desktop edition | Python |
-| 💬 **[Telegram-Androidmexo](https://github.com/mexoceo/Telegram-Androidmexo)** | Mexogram — my Telegram client fork | Java · C++ |
 
 ## 🛠️ Tech Stack
 
