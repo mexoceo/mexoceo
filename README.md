@@ -39,6 +39,14 @@ motto: "No PC? No problem. Build it anyway."
 
 </div>
 
+> **📱 PhoneDev — Build and release Android apps from only a phone. No PC. No Android Studio. No credit card.**
+>
+> A ready-made kit for students whose only computer is an Android phone: a working Android app template, a pre-set APK build on GitHub Actions, an AI skill that teaches your AI assistant the phone-only workflow, a checker that catches common mistakes before the build fails, and plain-English guides written for a phone screen.
+>
+> **Three ways to use it:** copy the template and every push builds your APK automatically · paste the Prompt Pack into ChatGPT / Gemini / Claude · or let an AI coding agent (Codex, Claude Code, Copilot, Cursor) follow the built-in `AGENTS.md` skill.
+>
+> 👉 **[github.com/mexoceo/PhoneDev](https://github.com/mexoceo/PhoneDev)** — free, open source, made for phone-only builders.
+
 | Project | What it is | Stack |
 |---|---|---|
 | 📱 **[PhoneDev](https://github.com/mexoceo/PhoneDev)** | Build Android apps with AI from your phone — templates, checker, prompts, proof apps | Python · Kotlin · GitHub Actions |
